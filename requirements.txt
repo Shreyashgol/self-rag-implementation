@@ -1,0 +1,13 @@
+# Direct notebook imports
+pydantic
+python-dotenv
+langchain-community
+langchain-openai
+langchain-text-splitters
+langchain-core
+langgraph
+
+# Runtime dependencies used by imported integrations
+pypdf
+faiss-cpu
+tavily-python
